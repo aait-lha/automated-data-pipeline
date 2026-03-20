@@ -1,0 +1,23 @@
+[
+  {
+    "source": "Mock RSS Feed",
+    "title": "Global Markets Rally Amidst Tech Earnings Surprise",
+    "content": "Technology giants smashed Q1 expectations today, leading to a strong rally across global equity markets. Investors are showing renewed confidence.",
+    "timestamp": "2026-03-19T08:00:00Z",
+    "url": "https://example.com/markets-rally"
+  },
+  {
+    "source": "Mock API Data",
+    "title": "Supply Chain Disruptions Deepen in the Red Sea",
+    "content": "Ongoing maritime border closures and heightened tensions are drastically increasing freight costs and delaying critical shipments of crude oil.",
+    "timestamp": "2026-03-18T14:30:00Z",
+    "url": "https://example.com/red-sea-supply-chain"
+  },
+  {
+    "source": "Mock Reddit Post",
+    "title": "Oil Prices Stabilize After Initial Spike",
+    "content": "It seems oil prices have finally found a temporary floor. Analysts attribute this to OPEC+ announcing no new production cuts for the next quarter.",
+    "timestamp": "2026-03-17T11:15:00Z",
+    "url": "https://example.com/oil-stabilize"
+  }
+]

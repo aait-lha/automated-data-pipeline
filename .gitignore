@@ -1,5 +1,4 @@
 solution_dev/
-*.json
 *.db
 *.csv
 *.png

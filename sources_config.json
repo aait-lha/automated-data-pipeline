@@ -1,0 +1,7 @@
+{
+  "rss_feeds": [
+    "http://feeds.bbci.co.uk/news/world/rss.xml",
+    "http://rss.cnn.com/rss/cnn_topstories.rss"
+  ],
+  "subreddits": ["geopolitics", "worldnews"]
+}
