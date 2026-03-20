@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  pipeline:
+    build: .
+    container_name: knowledge-pipeline
+    ports:
+      - "8555:8501"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    restart: always

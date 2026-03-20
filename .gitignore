@@ -1,0 +1,9 @@
+solution_dev/
+*.json
+*.db
+*.csv
+*.png
+.venv
+__pycache__/
+.env
+.DS_Store
